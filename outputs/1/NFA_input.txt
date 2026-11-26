@@ -1,0 +1,84 @@
+type: moore
+start state: q6
+final states: *q33qF
+
+states:
+q0 | q0 / Y0
+q1 | q1 / Y0
+q2 | q2 / Y0
+q3 | q3 / Y0
+q4 | q4 / Y0
+q5 | q5 / Y0
+q6 | q6 / Y0
+q7 | q7 / Y0
+q8 | q8 / Y0
+q9 | q9 / Y0
+q10 | q10 / Y0
+q11 | q11 / Y0
+q12 | q12 / Y0
+q13 | q13 / Y0
+q14 | q14 / Y0
+q15 | q15 / Y0
+q16 | q16 / Y0
+q17 | q17 / Y0
+q18 | q18 / Y0
+q19 | q19 / Y0
+q20 | q20 / Y0
+q21 | q21 / Y0
+q22 | q22 / Y0
+q23 | q23 / Y0
+q24 | q24 / Y0
+q25 | q25 / Y0
+q26 | q26 / Y0
+q27 | q27 / Y0
+q28 | q28 / Y0
+q29 | q29 / Y0
+q30 | q30 / Y0
+q31 | q31 / Y0
+q32 | q32 / Y0
+*q33qF | q33qF / Y0
+
+transitions:
+q0 q1 a
+q2 q3 b
+q4 q0 e
+q4 q2 e
+q1 q5 e
+q3 q5 e
+q6 q4 e
+q5 q4 e
+q5 q7 e
+q6 q7 e
+q8 q9 a
+q10 q11 a
+q12 q13 b
+q14 q10 e
+q14 q12 e
+q11 q15 e
+q13 q15 e
+q16 q14 e
+q15 q14 e
+q15 q17 e
+q16 q17 e
+q9 q16 e
+q18 q19 a
+q17 q18 e
+q20 q21 b
+q22 q23 a
+q24 q25 b
+q26 q22 e
+q26 q24 e
+q23 q27 e
+q25 q27 e
+q28 q26 e
+q27 q26 e
+q27 q29 e
+q28 q29 e
+q21 q28 e
+q30 q31 b
+q29 q30 e
+q32 q8 e
+q32 q20 e
+q19 *q33qF e
+q31 *q33qF e
+q7 q32 e
